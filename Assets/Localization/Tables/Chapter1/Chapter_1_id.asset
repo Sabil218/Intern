@@ -1,0 +1,115 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e9620f8c34305754d8cc9a7e49e852d9, type: 3}
+  m_Name: Chapter_1_id
+  m_EditorClassIdentifier: 
+  m_LocaleId:
+    m_Code: id
+  m_SharedData: {fileID: 11400000, guid: ece752f587ca41f41a2686e66d78229b, type: 2}
+  m_Metadata:
+    m_Items: []
+  m_TableData:
+  - m_Id: 75984814080
+    m_Localized: Ini adalah monolog pertama di Dunia Nara
+    m_Metadata:
+      m_Items: []
+  - m_Id: 113377034240
+    m_Localized: Ketika dunia hening, bahkan detail terkecil pun menjadi sebuah cerita.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 282826915840
+    m_Localized: "Angin berbicara pada laut. Laut berbicara pada kerang. Dan sekarang\u2026
+      kerang berbicara padamu."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 421884870656
+    m_Localized: Lentera
+    m_Metadata:
+      m_Items: []
+  - m_Id: 974257930240
+    m_Localized: Dinyalakan setiap malam untuk mereka yang tidak pernah kembali.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1022593089536
+    m_Localized: Menu Jeda
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1470133714944
+    m_Localized: Lanjutkan
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1598462640128
+    m_Localized: Ulangi
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1622667968512
+    m_Localized: Keluar
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1646344814592
+    m_Localized: Piece
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3743282905088
+    m_Localized: Aku pernah percaya bahwa hidup akan berjalan mulus. Bahwa arah itu
+      jelas, dan ombak hanya cerita.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4336844029952
+    m_Localized: Lalu badai datang. Impian retak, dan aku kehilangan arah. Bahkan
+      lautan terasa terlalu luas untuk dilalui.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5451569840275456
+    m_Localized: ini adalah deskripsi level 3
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4456226504704
+    m_Localized: Tekan "F" untuk melewati
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7469334806528
+    m_Localized: Nelayan
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7799317479424
+    m_Localized: 'Bulan menyinari gelombang, seperti lentera yang menuntun pulang.
+
+      Mungkin
+      itu hanya ilusi'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8275953991680
+    m_Localized: "Kenangan yang sengaja disimpan \u2014 tapi akhirnya dilepas ke
+      laut."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7860571095040
+    m_Localized: Balok
+    m_Metadata:
+      m_Items: []
+  - m_Id: 307456962740224
+    m_Localized: Botol
+    m_Metadata:
+      m_Items: []
+  - m_Id: 715003876098048
+    m_Localized: Liontin
+    m_Metadata:
+      m_Items: []
+  - m_Id: 715072008372224
+    m_Localized: Ada perasaan aneh saat memegang liontin ini seperti seseorang dulu
+      sangat mencintainya. Kepiting itu hanya menjaga ingatan itu sampai kau datang.
+    m_Metadata:
+      m_Items: []
+  references:
+    version: 2
+    RefIds: []

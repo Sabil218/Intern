@@ -1,0 +1,16 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1045 &1
+EditorBuildSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Scenes:
+  - enabled: 1
+    path: Assets/Scenes/MainMenu.unity
+    guid: de4f7c6a3f3376a48b9780303fe8fd4d
+  - enabled: 1
+    path: Assets/Scenes/Chapter_1 New Kecil.unity
+    guid: f3e94d81b870fa34393208c6db77851b
+  m_configObjects:
+    com.unity.addressableassets: {fileID: 11400000, guid: d65e822ef10fb1b438dcb36e06251e18, type: 2}
+    com.unity.localization.settings: {fileID: 11400000, guid: 94737ad5822b6fe4aba2b3eaac3769a8, type: 2}

@@ -1,0 +1,2561 @@
+fileFormatVersion: 2
+guid: 4beba5ef56aa0854a966c6c269d6d50d
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -5908306424760989314
+    second: wave_oldpier_level1_dava_0
+  - first:
+      213: 7954074844340837598
+    second: wave_oldpier_level1_dava_1
+  - first:
+      213: -3997824960399574618
+    second: wave_oldpier_level1_dava_2
+  - first:
+      213: 4283105292316042770
+    second: wave_oldpier_level1_dava_3
+  - first:
+      213: -1811262896086480365
+    second: wave_oldpier_level1_dava_4
+  - first:
+      213: -479607507820741807
+    second: wave_oldpier_level1_dava_5
+  - first:
+      213: 4926381032700667134
+    second: wave_oldpier_level1_dava_6
+  - first:
+      213: -8829902022625680655
+    second: wave_oldpier_level1_dava_7
+  - first:
+      213: -5819498355692693233
+    second: wave_oldpier_level1_dava_8
+  - first:
+      213: 1103417323443677215
+    second: wave_oldpier_level1_dava_9
+  - first:
+      213: 4576350355215406841
+    second: wave_oldpier_level1_dava_10
+  - first:
+      213: -1871460278792222707
+    second: wave_oldpier_level1_dava_11
+  - first:
+      213: -5364696667625958824
+    second: wave_oldpier_level1_dava_12
+  - first:
+      213: -6730735898186894848
+    second: wave_oldpier_level1_dava_13
+  - first:
+      213: -2731728591375658733
+    second: wave_oldpier_level1_dava_14
+  - first:
+      213: 2623472177621791453
+    second: wave_oldpier_level1_dava_15
+  - first:
+      213: -6867902874582361236
+    second: wave_oldpier_level1_dava_16
+  - first:
+      213: -1289102811660477808
+    second: wave_oldpier_level1_dava_17
+  - first:
+      213: 7160449581000958093
+    second: wave_oldpier_level1_dava_18
+  - first:
+      213: 5312900948751131351
+    second: wave_oldpier_level1_dava_19
+  - first:
+      213: -7172030107480015030
+    second: wave_oldpier_level1_dava_20
+  - first:
+      213: 5919746845526317919
+    second: wave_oldpier_level1_dava_21
+  - first:
+      213: 8885330489329457580
+    second: wave_oldpier_level1_dava_22
+  - first:
+      213: -5269138282945456407
+    second: wave_oldpier_level1_dava_23
+  - first:
+      213: -6880728968722977850
+    second: wave_oldpier_level1_dava_24
+  - first:
+      213: -3749855033097577878
+    second: wave_oldpier_level1_dava_25
+  - first:
+      213: 6520710856207458596
+    second: wave_oldpier_level1_dava_26
+  - first:
+      213: 7957676403372858106
+    second: wave_oldpier_level1_dava_27
+  - first:
+      213: 8951745417198125896
+    second: wave_oldpier_level1_dava_28
+  - first:
+      213: 5890934196274011840
+    second: wave_oldpier_level1_dava_29
+  - first:
+      213: 6403292040075165300
+    second: wave_oldpier_level1_dava_30
+  - first:
+      213: -299915631050080277
+    second: wave_oldpier_level1_dava_31
+  - first:
+      213: 6402531404479168603
+    second: wave_oldpier_level1_dava_32
+  - first:
+      213: -8212288192305014366
+    second: wave_oldpier_level1_dava_33
+  - first:
+      213: -1604768087561572983
+    second: wave_oldpier_level1_dava_34
+  - first:
+      213: -1418739452519510106
+    second: wave_oldpier_level1_dava_35
+  - first:
+      213: -3295055228200690431
+    second: wave_oldpier_level1_dava_36
+  - first:
+      213: 2525266302978788415
+    second: wave_oldpier_level1_dava_37
+  - first:
+      213: -8130937056828780272
+    second: wave_oldpier_level1_dava_38
+  - first:
+      213: 7355233505136467720
+    second: wave_oldpier_level1_dava_39
+  - first:
+      213: -5948829534630880451
+    second: wave_oldpier_level1_dava_40
+  - first:
+      213: -1001669142956656731
+    second: wave_oldpier_level1_dava_41
+  - first:
+      213: 4820447318102788679
+    second: wave_oldpier_level1_dava_42
+  - first:
+      213: -8384677786208154432
+    second: wave_oldpier_level1_dava_43
+  - first:
+      213: 3072274097975419320
+    second: wave_oldpier_level1_dava_44
+  - first:
+      213: -54586991593181787
+    second: wave_oldpier_level1_dava_45
+  - first:
+      213: 3680712570026008072
+    second: wave_oldpier_level1_dava_46
+  - first:
+      213: -2183933485559241635
+    second: wave_oldpier_level1_dava_47
+  - first:
+      213: 5589823747065601576
+    second: wave_oldpier_level1_dava_48
+  - first:
+      213: -4383186629208083732
+    second: wave_oldpier_level1_dava_49
+  - first:
+      213: -5715005612059947804
+    second: wave_oldpier_level1_dava_50
+  - first:
+      213: -8675848759618850801
+    second: wave_oldpier_level1_dava_51
+  - first:
+      213: -26506775181374813
+    second: wave_oldpier_level1_dava_52
+  - first:
+      213: 1751125208764318925
+    second: wave_oldpier_level1_dava_53
+  - first:
+      213: 1850797020739468111
+    second: wave_oldpier_level1_dava_54
+  - first:
+      213: -6558094508141523327
+    second: wave_oldpier_level1_dava_55
+  - first:
+      213: -6173565755431238352
+    second: wave_oldpier_level1_dava_56
+  - first:
+      213: -3550958160316891816
+    second: wave_oldpier_level1_dava_57
+  - first:
+      213: 4327949917071702186
+    second: wave_oldpier_level1_dava_58
+  - first:
+      213: -764182907827445720
+    second: wave_oldpier_level1_dava_59
+  - first:
+      213: 8608778479561486795
+    second: wave_oldpier_level1_dava_60
+  - first:
+      213: -2956179461757203760
+    second: wave_oldpier_level1_dava_61
+  - first:
+      213: -7677827899614177665
+    second: wave_oldpier_level1_dava_62
+  - first:
+      213: 7027399301935956272
+    second: wave_oldpier_level1_dava_63
+  - first:
+      213: 8009121410798741552
+    second: wave_oldpier_level1_dava_64
+  - first:
+      213: 730874902943187703
+    second: wave_oldpier_level1_dava_65
+  - first:
+      213: 7678973291842570881
+    second: wave_oldpier_level1_dava_66
+  - first:
+      213: 3574600886687354486
+    second: wave_oldpier_level1_dava_67
+  - first:
+      213: -8879553396710218168
+    second: wave_oldpier_level1_dava_68
+  - first:
+      213: 3206569673658593034
+    second: wave_oldpier_level1_dava_69
+  - first:
+      213: -966151395444659494
+    second: wave_oldpier_level1_dava_70
+  - first:
+      213: -1691989514589288072
+    second: wave_oldpier_level1_dava_71
+  - first:
+      213: -8149912773623085569
+    second: wave_oldpier_level1_dava_72
+  - first:
+      213: -2761370435520936023
+    second: wave_oldpier_level1_dava_73
+  - first:
+      213: -1712083113075992634
+    second: wave_oldpier_level1_dava_74
+  - first:
+      213: 8763908741865559211
+    second: wave_oldpier_level1_dava_75
+  - first:
+      213: 8600951146503986621
+    second: wave_oldpier_level1_dava_76
+  - first:
+      213: 7797449276044285915
+    second: wave_oldpier_level1_dava_77
+  - first:
+      213: -9038011699704947325
+    second: wave_oldpier_level1_dava_78
+  - first:
+      213: 7650859703435172113
+    second: wave_oldpier_level1_dava_79
+  - first:
+      213: -8240794907026009244
+    second: wave_oldpier_level1_dava_80
+  - first:
+      213: -4749241049393457407
+    second: wave_oldpier_level1_dava_81
+  - first:
+      213: -6712633027057213682
+    second: wave_oldpier_level1_dava_82
+  - first:
+      213: 4060051168171278907
+    second: wave_oldpier_level1_dava_83
+  - first:
+      213: -3744680530058979821
+    second: wave_oldpier_level1_dava_84
+  - first:
+      213: 6534145230796142683
+    second: wave_oldpier_level1_dava_85
+  - first:
+      213: -1450485393668069442
+    second: wave_oldpier_level1_dava_86
+  - first:
+      213: 155717630086279184
+    second: wave_oldpier_level1_dava_87
+  - first:
+      213: -7324472221554975988
+    second: wave_oldpier_level1_dava_88
+  - first:
+      213: -6061282852476390111
+    second: wave_oldpier_level1_dava_89
+  - first:
+      213: 4641883130711618911
+    second: wave_oldpier_level1_dava_90
+  - first:
+      213: 3469915876348202511
+    second: wave_oldpier_level1_dava_91
+  - first:
+      213: 6561036196316946220
+    second: wave_oldpier_level1_dava_92
+  - first:
+      213: -8898002051510587697
+    second: wave_oldpier_level1_dava_93
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: wave_oldpier_level1_dava_0
+      rect:
+        serializedVersion: 2
+        x: 467
+        y: 253
+        width: 62
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e7986f73c9a710ea0800000000000000
+      internalID: -5908306424760989314
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wave_oldpier_level1_dava_1
+      rect:
+        serializedVersion: 2
+        x: 1020
+        y: 254
+        width: 58
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: edc5ecdadec826e60800000000000000
+      internalID: 7954074844340837598
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wave_oldpier_level1_dava_2
+      rect:
+        serializedVersion: 2
+        x: 1407
+        y: 246
+        width: 80
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a97131416fd488c0800000000000000
+      internalID: -3997824960399574618
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wave_oldpier_level1_dava_3
+      rect:
+        serializedVersion: 2
+        x: 1473
+        y: 267
+        width: 11
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 216e71c0295a07b30800000000000000
+      internalID: 4283105292316042770
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wave_oldpier_level1_dava_4
+      rect:
+        serializedVersion: 2
+        x: 1537
+        y: 269
+        width: 64
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 31a8be31ef91dd6e0800000000000000
+      internalID: -1811262896086480365
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wave_oldpier_level1_dava_5
+      rect:
+        serializedVersion: 2
+        x: 1690
+        y: 261
+        width: 71
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 15bfbb043871859f0800000000000000
+      internalID: -479607507820741807
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wave_oldpier_level1_dava_6
+      rect:
+        serializedVersion: 2
+        x: 1818
+        y: 265
+        width: 58
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef4685ab2750e5440800000000000000
+      internalID: 4926381032700667134
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wave_oldpier_level1_dava_7
+      rect:
+        serializedVersion: 2
+        x: 1960
+        y: 267
+        width: 72
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f2a4eba4e2e57580800000000000000
+      internalID: -8829902022625680655
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wave_oldpier_level1_dava_8
+      rect:
+        serializedVersion: 2
+        x: 2003
+        y: 265
+        width: 17
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f0997f9141dfc3fa0800000000000000
+      internalID: -5819498355692693233
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wave_oldpier_level1_dava_9
+      rect:
+        serializedVersion: 2
+        x: 2090
+        y: 270
+        width: 58
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f186fd2a530205f00800000000000000
+      internalID: 1103417323443677215
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wave_oldpier_level1_dava_10
+      rect:
+        serializedVersion: 2
+        x: 2163
+        y: 265
+        width: 29
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f6d85ac666728f30800000000000000
+      internalID: 4576350355215406841
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wave_oldpier_level1_dava_11
+      rect:
+        serializedVersion: 2
+        x: 2256
+        y: 271
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d080657bacc3706e0800000000000000
+      internalID: -1871460278792222707
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wave_oldpier_level1_dava_12
+      rect:
+        serializedVersion: 2
+        x: 2708
+        y: 170
+        width: 126
+        height: 105
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 852de6eddc4cc85b0800000000000000
+      internalID: -5364696667625958824
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wave_oldpier_level1_dava_13
+      rect:
+        serializedVersion: 2
+        x: 620
+        y: 245
+        width: 71
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 002b99f8c5f9792a0800000000000000
+      internalID: -6730735898186894848
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wave_oldpier_level1_dava_14
+      rect:
+        serializedVersion: 2
+        x: 748
+        y: 249
+        width: 58
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3119648c153f61ad0800000000000000
+      internalID: -2731728591375658733
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wave_oldpier_level1_dava_15
+      rect:
+        serializedVersion: 2
+        x: 890
+        y: 251
+        width: 72
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd27449bb02786420800000000000000
+      internalID: 2623472177621791453
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wave_oldpier_level1_dava_16
+      rect:
+        serializedVersion: 2
+        x: 1093
+        y: 229
+        width: 45
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c6b52a829be40b0a0800000000000000
+      internalID: -6867902874582361236
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wave_oldpier_level1_dava_17
+      rect:
+        serializedVersion: 2
+        x: 1164
+        y: 248
+        width: 71
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 09a1500a2df2c1ee0800000000000000
+      internalID: -1289102811660477808
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wave_oldpier_level1_dava_18
+      rect:
+        serializedVersion: 2
+        x: 1294
+        y: 252
+        width: 55
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d8028abc4f60f5360800000000000000
+      internalID: 7160449581000958093
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wave_oldpier_level1_dava_19
+      rect:
+        serializedVersion: 2
+        x: 1590
+        y: 238
+        width: 72
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d2a52193473bb940800000000000000
+      internalID: 5312900948751131351
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wave_oldpier_level1_dava_20
+      rect:
+        serializedVersion: 2
+        x: 1734
+        y: 258
+        width: 14
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a4f3f35cd94d77c90800000000000000
+      internalID: -7172030107480015030
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wave_oldpier_level1_dava_21
+      rect:
+        serializedVersion: 2
+        x: 1891
+        y: 258
+        width: 31
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f5bd5df446a272250800000000000000
+      internalID: 5919746845526317919
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wave_oldpier_level1_dava_22
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 236
+        width: 55
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca91e68e0090f4b70800000000000000
+      internalID: 8885330489329457580
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wave_oldpier_level1_dava_23
+      rect:
+        serializedVersion: 2
+        x: 337
+        y: 230
+        width: 80
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e6df9416a240e6b0800000000000000
+      internalID: -5269138282945456407
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wave_oldpier_level1_dava_24
+      rect:
+        serializedVersion: 2
+        x: 664
+        y: 242
+        width: 14
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6cbe687657db280a0800000000000000
+      internalID: -6880728968722977850
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wave_oldpier_level1_dava_25
+      rect:
+        serializedVersion: 2
+        x: 821
+        y: 242
+        width: 31
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a6a120907b6d5fbc0800000000000000
+      internalID: -3749855033097577878
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wave_oldpier_level1_dava_26
+      rect:
+        serializedVersion: 2
+        x: 933
+        y: 249
+        width: 17
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 421674bb9f73e7a50800000000000000
+      internalID: 6520710856207458596
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wave_oldpier_level1_dava_27
+      rect:
+        serializedVersion: 2
+        x: 1207
+        y: 245
+        width: 20
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: afa1c8cf6885f6e60800000000000000
+      internalID: 7957676403372858106
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wave_oldpier_level1_dava_28
+      rect:
+        serializedVersion: 2
+        x: 1367
+        y: 246
+        width: 28
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 84343df470dfa3c70800000000000000
+      internalID: 8951745417198125896
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wave_oldpier_level1_dava_29
+      rect:
+        serializedVersion: 2
+        x: 2033
+        y: 234
+        width: 76
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ce1d14a07dc0c150800000000000000
+      internalID: 5890934196274011840
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wave_oldpier_level1_dava_30
+      rect:
+        serializedVersion: 2
+        x: 94
+        y: 232
+        width: 71
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 47e34c13f201dd850800000000000000
+      internalID: 6403292040075165300
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wave_oldpier_level1_dava_31
+      rect:
+        serializedVersion: 2
+        x: 137
+        y: 229
+        width: 20
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bef3ca4925c76dbf0800000000000000
+      internalID: -299915631050080277
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wave_oldpier_level1_dava_32
+      rect:
+        serializedVersion: 2
+        x: 297
+        y: 230
+        width: 28
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b50834be36c5ad850800000000000000
+      internalID: 6402531404479168603
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wave_oldpier_level1_dava_33
+      rect:
+        serializedVersion: 2
+        x: 520
+        y: 222
+        width: 72
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a956805667180e80800000000000000
+      internalID: -8212288192305014366
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wave_oldpier_level1_dava_34
+      rect:
+        serializedVersion: 2
+        x: 1631
+        y: 237
+        width: 17
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 98d62024de7bab9e0800000000000000
+      internalID: -1604768087561572983
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wave_oldpier_level1_dava_35
+      rect:
+        serializedVersion: 2
+        x: 1763
+        y: 229
+        width: 75
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6af0eb71cff9f4ce0800000000000000
+      internalID: -1418739452519510106
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wave_oldpier_level1_dava_36
+      rect:
+        serializedVersion: 2
+        x: 2074
+        y: 232
+        width: 19
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 10dddc75abc9542d0800000000000000
+      internalID: -3295055228200690431
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wave_oldpier_level1_dava_37
+      rect:
+        serializedVersion: 2
+        x: 21
+        y: 212
+        width: 47
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f3c8058b25c8b0320800000000000000
+      internalID: 2525266302978788415
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wave_oldpier_level1_dava_38
+      rect:
+        serializedVersion: 2
+        x: 561
+        y: 221
+        width: 17
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 01119ac83db192f80800000000000000
+      internalID: -8130937056828780272
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wave_oldpier_level1_dava_39
+      rect:
+        serializedVersion: 2
+        x: 693
+        y: 213
+        width: 75
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 80fd5b937e9031660800000000000000
+      internalID: 7355233505136467720
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wave_oldpier_level1_dava_40
+      rect:
+        serializedVersion: 2
+        x: 963
+        y: 218
+        width: 76
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d3b59f67e03817da0800000000000000
+      internalID: -5948829534630880451
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wave_oldpier_level1_dava_41
+      rect:
+        serializedVersion: 2
+        x: 1238
+        y: 215
+        width: 74
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a73997b83b5912f0800000000000000
+      internalID: -1001669142956656731
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wave_oldpier_level1_dava_42
+      rect:
+        serializedVersion: 2
+        x: 1475
+        y: 214
+        width: 37
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 74a4006cb4ba5e240800000000000000
+      internalID: 4820447318102788679
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wave_oldpier_level1_dava_43
+      rect:
+        serializedVersion: 2
+        x: 1512
+        y: 214
+        width: 38
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0cc44f43af3a3ab80800000000000000
+      internalID: -8384677786208154432
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wave_oldpier_level1_dava_44
+      rect:
+        serializedVersion: 2
+        x: 1804
+        y: 227
+        width: 17
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b16576b309e2aa20800000000000000
+      internalID: 3072274097975419320
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wave_oldpier_level1_dava_45
+      rect:
+        serializedVersion: 2
+        x: 34
+        y: 207
+        width: 20
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ad2bbc9b611e3ff0800000000000000
+      internalID: -54586991593181787
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wave_oldpier_level1_dava_46
+      rect:
+        serializedVersion: 2
+        x: 168
+        y: 199
+        width: 74
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 80e17b8c494841330800000000000000
+      internalID: 3680712570026008072
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wave_oldpier_level1_dava_47
+      rect:
+        serializedVersion: 2
+        x: 442
+        y: 198
+        width: 38
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d54292cd01c11b1e0800000000000000
+      internalID: -2183933485559241635
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wave_oldpier_level1_dava_48
+      rect:
+        serializedVersion: 2
+        x: 734
+        y: 211
+        width: 17
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 82e53e0f41b039d40800000000000000
+      internalID: 5589823747065601576
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wave_oldpier_level1_dava_49
+      rect:
+        serializedVersion: 2
+        x: 1004
+        y: 216
+        width: 19
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce27fcddbfacb23c0800000000000000
+      internalID: -4383186629208083732
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wave_oldpier_level1_dava_50
+      rect:
+        serializedVersion: 2
+        x: 1278
+        y: 213
+        width: 19
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ec8dcbdca830b0b0800000000000000
+      internalID: -5715005612059947804
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wave_oldpier_level1_dava_51
+      rect:
+        serializedVersion: 2
+        x: 1516
+        y: 210
+        width: 16
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f00b7ed0581399780800000000000000
+      internalID: -8675848759618850801
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wave_oldpier_level1_dava_52
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 197
+        width: 19
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3aa4c297a34d1aff0800000000000000
+      internalID: -26506775181374813
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wave_oldpier_level1_dava_53
+      rect:
+        serializedVersion: 2
+        x: 405
+        y: 198
+        width: 37
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc401a9791f3d4810800000000000000
+      internalID: 1751125208764318925
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wave_oldpier_level1_dava_54
+      rect:
+        serializedVersion: 2
+        x: 446
+        y: 194
+        width: 16
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f4bf68c951a5fa910800000000000000
+      internalID: 1850797020739468111
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wave_oldpier_level1_dava_55
+      rect:
+        serializedVersion: 2
+        x: 2227
+        y: 177
+        width: 108
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 18ec8c68ac7fcf4a0800000000000000
+      internalID: -6558094508141523327
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wave_oldpier_level1_dava_56
+      rect:
+        serializedVersion: 2
+        x: 497
+        y: 116
+        width: 49
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 035410687a6135aa0800000000000000
+      internalID: -6173565755431238352
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wave_oldpier_level1_dava_57
+      rect:
+        serializedVersion: 2
+        x: 804
+        y: 158
+        width: 108
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 85d7902fd5678bec0800000000000000
+      internalID: -3550958160316891816
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wave_oldpier_level1_dava_58
+      rect:
+        serializedVersion: 2
+        x: 1079
+        y: 143
+        width: 127
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa87db4e487ff0c30800000000000000
+      internalID: 4327949917071702186
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wave_oldpier_level1_dava_59
+      rect:
+        serializedVersion: 2
+        x: 1315
+        y: 151
+        width: 96
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8202583b1b31565f0800000000000000
+      internalID: -764182907827445720
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wave_oldpier_level1_dava_60
+      rect:
+        serializedVersion: 2
+        x: 1552
+        y: 139
+        width: 127
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc13a487a66887770800000000000000
+      internalID: 8608778479561486795
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wave_oldpier_level1_dava_61
+      rect:
+        serializedVersion: 2
+        x: 1788
+        y: 147
+        width: 96
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0da08a9217a89f6d0800000000000000
+      internalID: -2956179461757203760
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wave_oldpier_level1_dava_62
+      rect:
+        serializedVersion: 2
+        x: 1920
+        y: 135
+        width: 49
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f76d9e44430e27590800000000000000
+      internalID: -7677827899614177665
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wave_oldpier_level1_dava_63
+      rect:
+        serializedVersion: 2
+        x: 1995
+        y: 136
+        width: 140
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 03188beae66568160800000000000000
+      internalID: 7027399301935956272
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wave_oldpier_level1_dava_64
+      rect:
+        serializedVersion: 2
+        x: 2502
+        y: 162
+        width: 127
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 03862ad2d7d162f60800000000000000
+      internalID: 8009121410798741552
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wave_oldpier_level1_dava_65
+      rect:
+        serializedVersion: 2
+        x: 2582
+        y: 159
+        width: 24
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f24d251ad6942a00800000000000000
+      internalID: 730874902943187703
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wave_oldpier_level1_dava_66
+      rect:
+        serializedVersion: 2
+        x: 2870
+        y: 158
+        width: 49
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 18a0df32681319a60800000000000000
+      internalID: 7678973291842570881
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wave_oldpier_level1_dava_67
+      rect:
+        serializedVersion: 2
+        x: 129
+        y: 120
+        width: 127
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 67ecbc041988b9130800000000000000
+      internalID: 3574600886687354486
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wave_oldpier_level1_dava_68
+      rect:
+        serializedVersion: 2
+        x: 365
+        y: 128
+        width: 96
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 84669f84b3d75c480800000000000000
+      internalID: -8879553396710218168
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wave_oldpier_level1_dava_69
+      rect:
+        serializedVersion: 2
+        x: 572
+        y: 117
+        width: 140
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a0fe5f90126008c20800000000000000
+      internalID: 3206569673658593034
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wave_oldpier_level1_dava_70
+      rect:
+        serializedVersion: 2
+        x: 1159
+        y: 140
+        width: 24
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: adae54bbc6a8792f0800000000000000
+      internalID: -966151395444659494
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wave_oldpier_level1_dava_71
+      rect:
+        serializedVersion: 2
+        x: 1447
+        y: 139
+        width: 49
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 87948334088d488e0800000000000000
+      internalID: -1691989514589288072
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wave_oldpier_level1_dava_72
+      rect:
+        serializedVersion: 2
+        x: 1632
+        y: 136
+        width: 24
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff507c13381b5ee80800000000000000
+      internalID: -8149912773623085569
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wave_oldpier_level1_dava_73
+      rect:
+        serializedVersion: 2
+        x: 2322
+        y: 103
+        width: 130
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a742812834ada9d0800000000000000
+      internalID: -2761370435520936023
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wave_oldpier_level1_dava_74
+      rect:
+        serializedVersion: 2
+        x: 209
+        y: 117
+        width: 24
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c7192bca757d38e0800000000000000
+      internalID: -1712083113075992634
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wave_oldpier_level1_dava_75
+      rect:
+        serializedVersion: 2
+        x: 899
+        y: 104
+        width: 125
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba456da4198af9970800000000000000
+      internalID: 8763908741865559211
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wave_oldpier_level1_dava_76
+      rect:
+        serializedVersion: 2
+        x: 2397
+        y: 118
+        width: 27
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dbddbd97f77bc5770800000000000000
+      internalID: 8600951146503986621
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wave_oldpier_level1_dava_77
+      rect:
+        serializedVersion: 2
+        x: 2636
+        y: 104
+        width: 129
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd71fbccdca163c60800000000000000
+      internalID: 7797449276044285915
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wave_oldpier_level1_dava_78
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 86
+        width: 74
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 38d134b9e38829280800000000000000
+      internalID: -9038011699704947325
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wave_oldpier_level1_dava_79
+      rect:
+        serializedVersion: 2
+        x: 974
+        y: 99
+        width: 27
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1199a914d505d2a60800000000000000
+      internalID: 7650859703435172113
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wave_oldpier_level1_dava_80
+      rect:
+        serializedVersion: 2
+        x: 1213
+        y: 85
+        width: 129
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 463ddd391b0d2ad80800000000000000
+      internalID: -8240794907026009244
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wave_oldpier_level1_dava_81
+      rect:
+        serializedVersion: 2
+        x: 1686
+        y: 81
+        width: 129
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 107133a9d6e471eb0800000000000000
+      internalID: -4749241049393457407
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wave_oldpier_level1_dava_82
+      rect:
+        serializedVersion: 2
+        x: 2115
+        y: 78
+        width: 64
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e0f13b2b3dfe7d2a0800000000000000
+      internalID: -6712633027057213682
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wave_oldpier_level1_dava_83
+      rect:
+        serializedVersion: 2
+        x: 2180
+        y: 81
+        width: 66
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b3242c0c603385830800000000000000
+      internalID: 4060051168171278907
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wave_oldpier_level1_dava_84
+      rect:
+        serializedVersion: 2
+        x: 2711
+        y: 101
+        width: 26
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3165388e5e8380cc0800000000000000
+      internalID: -3744680530058979821
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wave_oldpier_level1_dava_85
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 76
+        width: 27
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b58ba60d772fdaa50800000000000000
+      internalID: 6534145230796142683
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wave_oldpier_level1_dava_86
+      rect:
+        serializedVersion: 2
+        x: 263
+        y: 62
+        width: 129
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb7a58e2837dedbe0800000000000000
+      internalID: -1450485393668069442
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wave_oldpier_level1_dava_87
+      rect:
+        serializedVersion: 2
+        x: 692
+        y: 59
+        width: 64
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 010fe8a0c58392200800000000000000
+      internalID: 155717630086279184
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wave_oldpier_level1_dava_88
+      rect:
+        serializedVersion: 2
+        x: 757
+        y: 1
+        width: 174
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c0bdffa325f3a5a90800000000000000
+      internalID: -7324472221554975988
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wave_oldpier_level1_dava_89
+      rect:
+        serializedVersion: 2
+        x: 1288
+        y: 82
+        width: 26
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1257af61c5ff1eba0800000000000000
+      internalID: -6061282852476390111
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wave_oldpier_level1_dava_90
+      rect:
+        serializedVersion: 2
+        x: 1761
+        y: 78
+        width: 26
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f55b1f61d184b6040800000000000000
+      internalID: 4641883130711618911
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wave_oldpier_level1_dava_91
+      rect:
+        serializedVersion: 2
+        x: 2189
+        y: 70
+        width: 23
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f0e093aea1e972030800000000000000
+      internalID: 3469915876348202511
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wave_oldpier_level1_dava_92
+      rect:
+        serializedVersion: 2
+        x: 335
+        y: 4
+        width: 29
+        height: 68
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2f93ff98ab7d0b50800000000000000
+      internalID: 6561036196316946220
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wave_oldpier_level1_dava_93
+      rect:
+        serializedVersion: 2
+        x: 766
+        y: 51
+        width: 23
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fcea30d1742f38480800000000000000
+      internalID: -8898002051510587697
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      wave_oldpier_level1_dava_0: -5908306424760989314
+      wave_oldpier_level1_dava_1: 7954074844340837598
+      wave_oldpier_level1_dava_10: 4576350355215406841
+      wave_oldpier_level1_dava_11: -1871460278792222707
+      wave_oldpier_level1_dava_12: -5364696667625958824
+      wave_oldpier_level1_dava_13: -6730735898186894848
+      wave_oldpier_level1_dava_14: -2731728591375658733
+      wave_oldpier_level1_dava_15: 2623472177621791453
+      wave_oldpier_level1_dava_16: -6867902874582361236
+      wave_oldpier_level1_dava_17: -1289102811660477808
+      wave_oldpier_level1_dava_18: 7160449581000958093
+      wave_oldpier_level1_dava_19: 5312900948751131351
+      wave_oldpier_level1_dava_2: -3997824960399574618
+      wave_oldpier_level1_dava_20: -7172030107480015030
+      wave_oldpier_level1_dava_21: 5919746845526317919
+      wave_oldpier_level1_dava_22: 8885330489329457580
+      wave_oldpier_level1_dava_23: -5269138282945456407
+      wave_oldpier_level1_dava_24: -6880728968722977850
+      wave_oldpier_level1_dava_25: -3749855033097577878
+      wave_oldpier_level1_dava_26: 6520710856207458596
+      wave_oldpier_level1_dava_27: 7957676403372858106
+      wave_oldpier_level1_dava_28: 8951745417198125896
+      wave_oldpier_level1_dava_29: 5890934196274011840
+      wave_oldpier_level1_dava_3: 4283105292316042770
+      wave_oldpier_level1_dava_30: 6403292040075165300
+      wave_oldpier_level1_dava_31: -299915631050080277
+      wave_oldpier_level1_dava_32: 6402531404479168603
+      wave_oldpier_level1_dava_33: -8212288192305014366
+      wave_oldpier_level1_dava_34: -1604768087561572983
+      wave_oldpier_level1_dava_35: -1418739452519510106
+      wave_oldpier_level1_dava_36: -3295055228200690431
+      wave_oldpier_level1_dava_37: 2525266302978788415
+      wave_oldpier_level1_dava_38: -8130937056828780272
+      wave_oldpier_level1_dava_39: 7355233505136467720
+      wave_oldpier_level1_dava_4: -1811262896086480365
+      wave_oldpier_level1_dava_40: -5948829534630880451
+      wave_oldpier_level1_dava_41: -1001669142956656731
+      wave_oldpier_level1_dava_42: 4820447318102788679
+      wave_oldpier_level1_dava_43: -8384677786208154432
+      wave_oldpier_level1_dava_44: 3072274097975419320
+      wave_oldpier_level1_dava_45: -54586991593181787
+      wave_oldpier_level1_dava_46: 3680712570026008072
+      wave_oldpier_level1_dava_47: -2183933485559241635
+      wave_oldpier_level1_dava_48: 5589823747065601576
+      wave_oldpier_level1_dava_49: -4383186629208083732
+      wave_oldpier_level1_dava_5: -479607507820741807
+      wave_oldpier_level1_dava_50: -5715005612059947804
+      wave_oldpier_level1_dava_51: -8675848759618850801
+      wave_oldpier_level1_dava_52: -26506775181374813
+      wave_oldpier_level1_dava_53: 1751125208764318925
+      wave_oldpier_level1_dava_54: 1850797020739468111
+      wave_oldpier_level1_dava_55: -6558094508141523327
+      wave_oldpier_level1_dava_56: -6173565755431238352
+      wave_oldpier_level1_dava_57: -3550958160316891816
+      wave_oldpier_level1_dava_58: 4327949917071702186
+      wave_oldpier_level1_dava_59: -764182907827445720
+      wave_oldpier_level1_dava_6: 4926381032700667134
+      wave_oldpier_level1_dava_60: 8608778479561486795
+      wave_oldpier_level1_dava_61: -2956179461757203760
+      wave_oldpier_level1_dava_62: -7677827899614177665
+      wave_oldpier_level1_dava_63: 7027399301935956272
+      wave_oldpier_level1_dava_64: 8009121410798741552
+      wave_oldpier_level1_dava_65: 730874902943187703
+      wave_oldpier_level1_dava_66: 7678973291842570881
+      wave_oldpier_level1_dava_67: 3574600886687354486
+      wave_oldpier_level1_dava_68: -8879553396710218168
+      wave_oldpier_level1_dava_69: 3206569673658593034
+      wave_oldpier_level1_dava_7: -8829902022625680655
+      wave_oldpier_level1_dava_70: -966151395444659494
+      wave_oldpier_level1_dava_71: -1691989514589288072
+      wave_oldpier_level1_dava_72: -8149912773623085569
+      wave_oldpier_level1_dava_73: -2761370435520936023
+      wave_oldpier_level1_dava_74: -1712083113075992634
+      wave_oldpier_level1_dava_75: 8763908741865559211
+      wave_oldpier_level1_dava_76: 8600951146503986621
+      wave_oldpier_level1_dava_77: 7797449276044285915
+      wave_oldpier_level1_dava_78: -9038011699704947325
+      wave_oldpier_level1_dava_79: 7650859703435172113
+      wave_oldpier_level1_dava_8: -5819498355692693233
+      wave_oldpier_level1_dava_80: -8240794907026009244
+      wave_oldpier_level1_dava_81: -4749241049393457407
+      wave_oldpier_level1_dava_82: -6712633027057213682
+      wave_oldpier_level1_dava_83: 4060051168171278907
+      wave_oldpier_level1_dava_84: -3744680530058979821
+      wave_oldpier_level1_dava_85: 6534145230796142683
+      wave_oldpier_level1_dava_86: -1450485393668069442
+      wave_oldpier_level1_dava_87: 155717630086279184
+      wave_oldpier_level1_dava_88: -7324472221554975988
+      wave_oldpier_level1_dava_89: -6061282852476390111
+      wave_oldpier_level1_dava_9: 1103417323443677215
+      wave_oldpier_level1_dava_90: 4641883130711618911
+      wave_oldpier_level1_dava_91: 3469915876348202511
+      wave_oldpier_level1_dava_92: 6561036196316946220
+      wave_oldpier_level1_dava_93: -8898002051510587697
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

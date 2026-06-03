@@ -1,0 +1,112 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5b11a58205ec3474ca216360e9fa74a8, type: 3}
+  m_Name: Chapter_1 Shared Data
+  m_EditorClassIdentifier: 
+  m_TableCollectionName: Chapter_1
+  m_TableCollectionNameGuidString: ece752f587ca41f41a2686e66d78229b
+  m_Entries:
+  - m_Id: 75984814080
+    m_Key: Monologue_Key
+    m_Metadata:
+      m_Items: []
+  - m_Id: 113377034240
+    m_Key: OpeningText_Key
+    m_Metadata:
+      m_Items: []
+  - m_Id: 282826915840
+    m_Key: KerangLevel1_Key
+    m_Metadata:
+      m_Items: []
+  - m_Id: 421884870656
+    m_Key: LanternTitle_Key
+    m_Metadata:
+      m_Items: []
+  - m_Id: 974257930240
+    m_Key: LanternDescription_Key
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1022593089536
+    m_Key: MenuTitle_Key
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1470133714944
+    m_Key: Continue_Key
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1598462640128
+    m_Key: Restart_Key
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1622667968512
+    m_Key: Exit_Key
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1646344814592
+    m_Key: Level3PiecePuzzle_Key
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3743282905088
+    m_Key: Level3DescriptionPiece1_Key
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4336844029952
+    m_Key: Level3DescriptionPiece2_Key
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4456226504704
+    m_Key: Skip_Key
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7469334806528
+    m_Key: Level2LetterTitle_Key
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7799317479424
+    m_Key: Level2LetterDescription_Key
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7860571095040
+    m_Key: BoxTitle_key
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8275953991680
+    m_Key: BoxDescription_Key
+    m_Metadata:
+      m_Items: []
+  - m_Id: 307456962740224
+    m_Key: KerangLevel1Title_Key
+    m_Metadata:
+      m_Items: []
+  - m_Id: 715003876098048
+    m_Key: Level4PendantTitle
+    m_Metadata:
+      m_Items: []
+  - m_Id: 715072008372224
+    m_Key: Level4PendantDescription
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5451569840275456
+    m_Key: Level3Description3
+    m_Metadata:
+      m_Items: []
+  m_Metadata:
+    m_Items: []
+  m_KeyGenerator:
+    rid: 6473855763185139743
+  references:
+    version: 2
+    RefIds:
+    - rid: 6473855763185139743
+      type: {class: DistributedUIDGenerator, ns: UnityEngine.Localization.Tables, asm: Unity.Localization}
+      data:
+        m_CustomEpoch: 1764051034273

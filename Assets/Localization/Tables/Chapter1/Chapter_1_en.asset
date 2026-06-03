@@ -1,0 +1,115 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e9620f8c34305754d8cc9a7e49e852d9, type: 3}
+  m_Name: Chapter_1_en
+  m_EditorClassIdentifier: 
+  m_LocaleId:
+    m_Code: en
+  m_SharedData: {fileID: 11400000, guid: ece752f587ca41f41a2686e66d78229b, type: 2}
+  m_Metadata:
+    m_Items: []
+  m_TableData:
+  - m_Id: 75984814080
+    m_Localized: This is first monologue in "Dunia Nara"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 113377034240
+    m_Localized: When the world is quiet, even the smallest details become a story.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 282826915840
+    m_Localized: "The wind speaks to the sea. The sea speaks to the clam. And now\u2026
+      the clam speaks to you."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 421884870656
+    m_Localized: Lantern
+    m_Metadata:
+      m_Items: []
+  - m_Id: 974257930240
+    m_Localized: Lit every night for those who never returned.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1022593089536
+    m_Localized: Pause Menu
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1470133714944
+    m_Localized: Continue
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1598462640128
+    m_Localized: Restart
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1622667968512
+    m_Localized: Exit
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3743282905088
+    m_Localized: I once believed that life would be smooth sailing. That the direction
+      was clear, and the waves were just stories.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1646344814592
+    m_Localized: Piece
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4336844029952
+    m_Localized: Then the storm came. My dreams shattered, and I lost my way. Even
+      the ocean felt too vast to navigate.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5451569840275456
+    m_Localized: this is level 3 description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4456226504704
+    m_Localized: Press "F" to skip
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7469334806528
+    m_Localized: Fisherman
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7799317479424
+    m_Localized: 'The moon illuminated the waves, like a lantern guiding us home.
+
+      Maybe
+      it was just an illusion'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8275953991680
+    m_Localized: "Memories that were intentionally kept \u2014 but ultimately released
+      into the sea."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7860571095040
+    m_Localized: Box
+    m_Metadata:
+      m_Items: []
+  - m_Id: 307456962740224
+    m_Localized: Bottle
+    m_Metadata:
+      m_Items: []
+  - m_Id: 715003876098048
+    m_Localized: Pendant
+    m_Metadata:
+      m_Items: []
+  - m_Id: 715072008372224
+    m_Localized: There's a strange feeling holding this pendant, like someone once
+      loved it deeply. The crab was just keeping that memory until you came along.
+    m_Metadata:
+      m_Items: []
+  references:
+    version: 2
+    RefIds: []
